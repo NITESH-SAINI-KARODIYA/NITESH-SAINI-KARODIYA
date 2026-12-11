@@ -1,4 +1,4 @@
-# Hi, I'm Nitesh Saini 👋
+# Hi 👋, I'm Nitesh Saini 
 
 **Computer Science Engineer | Web & Full-Stack Development**
 
